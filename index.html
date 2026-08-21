@@ -1,0 +1,531 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <title>PANDAS // MATRIX_SYSTEM_DECK</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- Reveal.js & Dark Theme CSS -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.css">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/theme/black.min.css">
+  
+  <!-- Code Highlighting (Matrix Green Accent) -->
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/styles/matrix.min.css">
+
+  <style>
+    :root {
+      --matrix-green: #00ff41;
+      --matrix-dark-green: #003b00;
+      --matrix-bg: #000800;
+      --matrix-dim: #00802b;
+      --matrix-card: rgba(0, 20, 0, 0.85);
+    }
+
+    body, .reveal {
+      background-color: var(--matrix-bg) !important;
+      color: #00ff41 !important;
+      font-family: 'Consolas', 'Courier New', monospace !important;
+    }
+
+    /* Headings */
+    .reveal h1, .reveal h2, .reveal h3, .reveal h4 {
+      color: var(--matrix-green) !important;
+      font-family: 'Consolas', 'Courier New', monospace !important;
+      text-transform: uppercase;
+      letter-spacing: 2px;
+      text-shadow: 0 0 10px rgba(0, 255, 65, 0.6);
+    }
+
+    .reveal h2 {
+      border-bottom: 2px solid var(--matrix-dim);
+      padding-bottom: 10px;
+      margin-bottom: 30px;
+      font-size: 1.5em;
+    }
+
+    .reveal h2::before {
+      content: "> ";
+      color: var(--matrix-green);
+    }
+
+    /* Text & Lists */
+    .reveal p, .reveal li {
+      color: #a3ffa3;
+      font-size: 0.85em;
+      line-height: 1.5;
+    }
+
+    .reveal ul {
+      list-style-type: square;
+    }
+
+    .reveal strong {
+      color: #ffffff;
+      text-shadow: 0 0 5px var(--matrix-green);
+    }
+
+    /* Code Blocks */
+    .reveal pre {
+      border: 1px solid var(--matrix-green);
+      box-shadow: 0 0 15px rgba(0, 255, 65, 0.3);
+      border-radius: 4px;
+      background: #001000 !important;
+      width: 100%;
+    }
+
+    .reveal pre code {
+      color: var(--matrix-green) !important;
+      background: transparent !important;
+      font-size: 0.8em;
+      line-height: 1.35;
+      max-height: 450px;
+    }
+
+    /* Matrix Cards / Grid */
+    .grid-2 {
+      display: grid;
+      grid-template-columns: 1fr 1fr;
+      gap: 20px;
+    }
+
+    .matrix-card {
+      background: var(--matrix-card);
+      border: 1px solid var(--matrix-dim);
+      box-shadow: inset 0 0 10px rgba(0, 255, 65, 0.2);
+      padding: 20px;
+      border-radius: 6px;
+      text-align: left;
+    }
+
+    .matrix-card h3, .matrix-card h4 {
+      margin-top: 0;
+      color: #ffffff !important;
+    }
+
+    /* Reveal.js Controls Theme Overrides */
+    .reveal .controls {
+      color: var(--matrix-green) !important;
+    }
+    .reveal .progress {
+      color: var(--matrix-green) !important;
+      background: var(--matrix-dark-green);
+    }
+    .reveal .progress span {
+      background: var(--matrix-green) !important;
+      box-shadow: 0 0 10px var(--matrix-green);
+    }
+
+    /* Terminal Prompt Tag */
+    .tag {
+      background: var(--matrix-dark-green);
+      color: var(--matrix-green);
+      padding: 2px 8px;
+      font-size: 0.7em;
+      border-radius: 3px;
+      border: 1px solid var(--matrix-dim);
+    }
+  </style>
+</head>
+<body>
+
+<div class="reveal">
+  <div class="slides">
+
+    <!-- Slide 1 -->
+    <section data-transition="zoom">
+      <h1>PANDAS // CORE</h1>
+      <h3>High-Performance Data Analysis Matrix</h3>
+      <p class="fragment fade-up"><span class="tag">SYSTEM INITIALIZED</span> 30-Node Neural Download</p>
+      <p><small style="color: var(--matrix-dim);">Press space or arrow keys to navigate</small></p>
+    </section>
+
+    <!-- Slide 2 -->
+    <section data-transition="slide">
+      <h2>Node 01: What is Pandas?</h2>
+      <ul>
+        <li class="fragment fade-up">Open-source Python data extraction and manipulation library.</li>
+        <li class="fragment fade-up">Built directly on top of <strong>NumPy</strong> high-speed array processing.</li>
+        <li class="fragment fade-up">Handles heterogeneous tabular data structure simulations seamlessly.</li>
+      </ul>
+    </section>
+
+    <!-- Slide 3 -->
+    <section data-transition="slide">
+      <h2>Node 02: Origin Story</h2>
+      <div class="matrix-card fragment fade-in">
+        <h4>System Creator: Wes McKinney (2008)</h4>
+        <p>Engineered to bypass performance bottlenecks in quantitative financial modeling. Derived from <em>Panel Data</em> econometrics.</p>
+      </div>
+    </section>
+
+    <!-- Slide 4 -->
+    <section data-transition="slide">
+      <h2>Node 03: Architecture Position</h2>
+      <div class="grid-2">
+        <div class="matrix-card fragment fade-right">
+          <h4>Core Subsystems</h4>
+          <ul>
+            <li>DataFrames & Series</li>
+            <li>Null Value Sanitization</li>
+            <li>I/O Stream Connectors</li>
+          </ul>
+        </div>
+        <div class="matrix-card fragment fade-left">
+          <h4>Ecosystem Links</h4>
+          <ul>
+            <li>NumPy (Array Engine)</li>
+            <li>Matplotlib (Visual Output)</li>
+            <li>Scikit-Learn (ML Matrix)</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 5 -->
+    <section data-transition="slide">
+      <h2>Node 04: Injection & Setup</h2>
+      <p>Terminal Package Injection:</p>
+      <pre><code class="language-bash"># Pip injection
+pip install pandas numpy
+
+# Conda injection
+conda install pandas</code></pre>
+      <p class="fragment fade-up">Standard Import Protocol:</p>
+      <pre class="fragment fade-up"><code class="language-python">import pandas as pd
+import numpy as np</code></pre>
+    </section>
+
+    <!-- Slide 6 -->
+    <section data-transition="slide">
+      <h2>Node 05: Data Structures</h2>
+      <div class="grid-2">
+        <div class="matrix-card fragment zoom-in">
+          <h3>Series</h3>
+          <p>1D Labeled Homogeneous / Heterogeneous Array.</p>
+        </div>
+        <div class="matrix-card fragment zoom-in">
+          <h3>DataFrame</h3>
+          <p>2D Labeled Tabular Matrix Structure with Mutable Columns.</p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Slide 7 -->
+    <section data-transition="slide">
+      <h2>Node 06: Constructing a Series</h2>
+      <pre><code class="language-python"># Constructing labeled 1D Array
+data = [10, 20, 30, 40]
+s = pd.Series(data, index=['node_a', 'node_b', 'node_c', 'node_d'])
+
+print(s)
+# Output:
+# node_a    10
+# node_b    20
+# dtype: int64</code></pre>
+    </section>
+
+    <!-- Slide 8 -->
+    <section data-transition="slide">
+      <h2>Node 07: Constructing a DataFrame</h2>
+      <pre><code class="language-python"># Constructing 2D Matrix from Dictionary Stream
+raw_matrix = {
+    'Agent': ['Smith', 'Brown', 'Jones'],
+    'Level': [99, 85, 88],
+    'Sector': ['Core', 'Grid', 'Border']
+}
+df = pd.DataFrame(raw_matrix)
+print(df)</code></pre>
+    </section>
+
+    <!-- Slide 9 -->
+    <section data-transition="slide">
+      <h2>Node 08: Ingesting Streams (CSV / JSON)</h2>
+      <pre><code class="language-python"># CSV Stream Ingestion
+df_csv = pd.read_csv('matrix_data.csv')
+
+# Excel Stream Ingestion
+df_excel = pd.read_excel('grid.xlsx', sheet_name='Nodes')
+
+# JSON Ingestion
+df_json = pd.read_json('stream.json')</code></pre>
+    </section>
+
+    <!-- Slide 10 -->
+    <section data-transition="slide">
+      <h2>Node 09: SQL & Web Extraction</h2>
+      <pre><code class="language-python">import sqlite3
+
+# Querying Relational Matrix
+conn = sqlite3.connect('simulation.db')
+df_sql = pd.read_sql_query("SELECT * FROM agents;", conn)
+
+# Scraping HTML Table Structure
+df_web = pd.read_html('https://matrix.net/data.html')[0]</code></pre>
+    </section>
+
+    <!-- Slide 11 -->
+    <section data-transition="slide">
+      <h2>Node 10: Matrix Inspection</h2>
+      <pre><code class="language-python"># Preview top N records
+df.head(5)
+
+# Inspect Schema & Non-Null memory state
+df.info()
+
+# Read Matrix Dimensions (Rows, Columns)
+rows, cols = df.shape</code></pre>
+    </section>
+
+    <!-- Slide 12 -->
+    <section data-transition="slide">
+      <h2>Node 11: Statistical Metrics</h2>
+      <pre><code class="language-python"># Generate summary metric distribution
+df.describe()
+
+# Count frequency of distinct categorical nodes
+df['Sector'].value_counts()</code></pre>
+    </section>
+
+    <!-- Slide 13 -->
+    <section data-transition="slide">
+      <h2>Node 12: Label Selection (.loc)</h2>
+      <pre><code class="language-python"># Syntax: df.loc[row_labels, column_labels]
+
+# Select target nodes by explicit label
+subset = df.loc[0:2, ['Agent', 'Sector']]
+
+# Conditional Label Filtering
+high_level = df.loc[df['Level'] > 85, ['Agent', 'Level']]</code></pre>
+    </section>
+
+    <!-- Slide 14 -->
+    <section data-transition="slide">
+      <h2>Node 13: Position Selection (.iloc)</h2>
+      <pre><code class="language-python"># Syntax: df.iloc[row_index, col_index]
+
+# Extract first 3 rows & first 2 columns
+sub_matrix = df.iloc[0:3, 0:2]
+
+# Extract terminal bottom node
+terminal_node = df.iloc[-1, :]</code></pre>
+    </section>
+
+    <!-- Slide 15 -->
+    <section data-transition="slide">
+      <h2>Node 14: Boolean Logic Filtering</h2>
+      <pre><code class="language-python"># Single logic constraint
+active_agents = df[df['Level'] >= 90]
+
+# Multi-condition logic (AND = &, OR = |)
+grid_smiths = df[(df['Level'] > 80) & (df['Agent'] == 'Smith')]</code></pre>
+    </section>
+
+    <!-- Slide 16 -->
+    <section data-transition="slide">
+      <h2>Node 15: Column Operations</h2>
+      <pre><code class="language-python"># Compute new column state
+df['Power_Index'] = df['Level'] * 1.5
+
+# Purge column vector
+df = df.drop(columns=['Power_Index'])
+
+# Mutate Column Label
+df = df.rename(columns={'Agent': 'Entity_Name'})</code></pre>
+    </section>
+
+    <!-- Slide 17 -->
+    <section data-transition="slide">
+      <h2>Node 16: Detecting Missing Data</h2>
+      <pre><code class="language-python"># Scan matrix for NaN / Null anomalies
+null_mask = df.isna()
+
+# Count total missing instances per column vector
+missing_summary = df.isna().sum()</code></pre>
+    </section>
+
+    <!-- Slide 18 -->
+    <section data-transition="slide">
+      <h2>Node 17: Sanitizing Missing Data</h2>
+      <pre><code class="language-python"># Purge rows containing null anomalies
+clean_df = df.dropna()
+
+# Impute null anomalies with calculated mean vector
+df['Level'] = df['Level'].fillna(df['Level'].mean())</code></pre>
+    </section>
+
+    <!-- Slide 19 -->
+    <section data-transition="slide">
+      <h2>Node 18: De-duplication Protocol</h2>
+      <pre><code class="language-python"># Identify duplicate records
+is_dup = df.duplicated()
+
+# Purge redundant duplicate records
+df_unique = df.drop_duplicates(subset=['Entity_Name'], keep='first')</code></pre>
+    </section>
+
+    <!-- Slide 20 -->
+    <section data-transition="slide">
+      <h2>Node 19: Vector Transformation</h2>
+      <pre><code class="language-python"># Apply custom lambda transformation vector
+df['Threat_Class'] = df['Level'].apply(
+    lambda val: 'CRITICAL' if val >= 90 else 'STANDARD'
+)
+
+# Remap discrete values via dictionary
+df['Sector_Code'] = df['Sector'].map({'Core': 1, 'Grid': 2})</code></pre>
+    </section>
+
+    <!-- Slide 21 -->
+    <section data-transition="slide">
+      <h2>Node 20: Vectorized String Operations</h2>
+      <pre><code class="language-python"># Convert column vector to uppercase string
+df['Entity_Name'] = df['Entity_Name'].str.upper()
+
+# String regex match search
+smith_entities = df[df['Entity_Name'].str.contains('SMITH')]</code></pre>
+    </section>
+
+    <!-- Slide 22 -->
+    <section data-transition="slide">
+      <h2>Node 21: GroupBy Mechanism</h2>
+      <div class="matrix-card">
+        <h4>Split -> Apply -> Combine</h4>
+        <p>Partition data matrix into categorical buckets and compute aggregate states.</p>
+      </div>
+      <pre><code class="language-python"># Group by sector and compute average level
+sector_stats = df.groupby('Sector')['Level'].mean()</code></pre>
+    </section>
+
+    <!-- Slide 23 -->
+    <section data-transition="slide">
+      <h2>Node 22: Advanced Aggregations</h2>
+      <pre><code class="language-python"># Run multi-metric calculations simultaneously
+df.groupby('Sector').agg({
+    'Level': ['mean', 'min', 'max'],
+    'Entity_Name': 'count'
+})</code></pre>
+    </section>
+
+    <!-- Slide 24 -->
+    <section data-transition="slide">
+      <h2>Node 23: Merging Matrix Streams</h2>
+      <pre><code class="language-python"># SQL-Style relational join operation
+joined_matrix = pd.merge(
+    df_agents, 
+    df_logs, 
+    on='entity_id', 
+    how='inner' # Options: 'inner', 'outer', 'left', 'right'
+)</code></pre>
+    </section>
+
+    <!-- Slide 25 -->
+    <section data-transition="slide">
+      <h2>Node 24: Matrix Concatenation</h2>
+      <pre><code class="language-python"># Stack data matrices vertically (Axis 0)
+stacked_vertical = pd.concat([df_zone1, df_zone2], axis=0)
+
+# Bind data matrices horizontally (Axis 1)
+stacked_horizontal = pd.concat([df_zone1, df_zone2], axis=1)</code></pre>
+    </section>
+
+    <!-- Slide 26 -->
+    <section data-transition="slide">
+      <h2>Node 25: Pivot Table Synthesis</h2>
+      <pre><code class="language-python"># Synthesize multidimensional summary grid
+pivot_grid = df.pivot_table(
+    index='Sector',
+    columns='Threat_Class',
+    values='Level',
+    aggfunc='mean'
+)</code></pre>
+    </section>
+
+    <!-- Slide 27 -->
+    <section data-transition="slide">
+      <h2>Node 26: Data Reshaping (Melt)</h2>
+      <pre><code class="language-python"># Unpivot matrix from wide format to long telemetry format
+unpivoted = pd.melt(
+    df,
+    id_vars=['Entity_Name'],
+    value_vars=['Q1_Activity', 'Q2_Activity'],
+    var_name='Time_Cycle',
+    value_name='Metrics'
+)</code></pre>
+    </section>
+
+    <!-- Slide 28 -->
+    <section data-transition="slide">
+      <h2>Node 27: Time Series Operations</h2>
+      <pre><code class="language-python"># Parse timestamp stream into Datetime index
+df['Timestamp'] = pd.to_datetime(df['Timestamp_String'])
+
+# Extract temporal components
+df['Cycle_Year'] = df['Timestamp'].dt.year
+df['Day_Name'] = df['Timestamp'].dt.day_name()</code></pre>
+    </section>
+
+    <!-- Slide 29 -->
+    <section data-transition="slide">
+      <h2>Node 28: Time Resampling & Rolling Windows</h2>
+      <pre><code class="language-python"># Set Datetime index
+df.set_index('Timestamp', inplace=True)
+
+# Monthly Resampling aggregation
+monthly_metric = df['Level'].resample('M').sum()
+
+# 7-Step Rolling Moving Average
+df['7Step_MA'] = df['Level'].rolling(window=7).mean()</code></pre>
+    </section>
+
+    <!-- Slide 30 -->
+    <section data-transition="zoom">
+      <h2>Node 29: Exporting Processed Data</h2>
+      <pre><code class="language-python"># Export processed data to clean CSV
+df.to_csv('cleaned_matrix.csv', index=False)
+
+# Export to Excel sheet
+df.to_excel('grid_report.xlsx', sheet_name='Active_Nodes')
+
+# Export to JSON
+df.to_json('telemetry.json')</code></pre>
+    </section>
+
+    <!-- Slide 31 -->
+    <section data-transition="zoom">
+      <h2>Node 30: System Optimization</h2>
+      <div class="matrix-card fragment fade-up">
+        <h4>1. Vectorization Over Loops</h4>
+        <p>Never use <code>iterrows()</code>. Utilize vectorized NumPy C-bindings.</p>
+      </div>
+      <div class="matrix-card fragment fade-up" style="margin-top: 15px;">
+        <h4>2. Memory Downcasting</h4>
+        <p>Downcast <code>int64</code>/<code>float64</code> types and convert repeated text to <code>category</code> dtypes.</p>
+      </div>
+    </section>
+
+  </div>
+</div>
+
+<!-- Reveal.js & Syntax Highlighting JS -->
+<script src="https://cdnjs.cloudflare.com/ajax/libs/reveal.js/4.5.0/reveal.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/highlight.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/languages/python.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/highlight.js/11.7.0/languages/bash.min.js"></script>
+
+<script>
+  // Initialize Reveal.js presentation with animated transitions
+  Reveal.initialize({
+    controls: true,
+    progress: true,
+    center: true,
+    hash: true,
+    transition: 'slide', // slide, fade, convex, concave, zoom
+    transitionSpeed: 'fast',
+    backgroundTransition: 'fade'
+  }).then(() => {
+    hljs.highlightAll();
+  });
+</script>
+
+</body>
+</html>
